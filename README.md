@@ -128,6 +128,16 @@ These match the exploratory findings. `MonthlyCharges` and `TotalCharges` have o
 2. Open `churn_prediction.ipynb` in Google Colab or Jupyter.
 3. Install dependencies if needed: `pip install pandas scikit-learn matplotlib seaborn`
 4. Run all cells in order (Runtime, then Run all).
+5. ## Streamlit demo
+
+A small app lets you enter a customer's details and see the estimated churn probability.
+
+To run it locally:
+1. Open a terminal in the `app` folder.
+2. `pip install -r requirements.txt`
+3. `streamlit run app.py`
+
+The app uses a decision threshold of 0.4 and estimates TotalCharges as tenure x monthly charges. It is a demo model on a public dataset, not a tool for real customers.
 
 ## Author
 
